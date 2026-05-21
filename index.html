@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nagaraju Kurra | AI Engineer Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#020617;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .gradient-text{
+      background:linear-gradient(to right,#38bdf8,#8b5cf6);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .glass{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.08);
+      backdrop-filter:blur(15px);
+    }
+
+    .hero-bg{
+      background:
+      radial-gradient(circle at top left,#0f172a,#020617 60%);
+    }
+
+    .glow{
+      box-shadow:0 0 40px rgba(56,189,248,0.2);
+    }
+
+    .profile-image{
+      animation:float 4s ease-in-out infinite;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(-12px);
+      }
+      100%{
+        transform:translateY(0px);
+      }
+    }
+
+    .skill-card:hover{
+      transform:translateY(-10px);
+      transition:0.4s;
+    }
+
+    .project-card:hover{
+      transform:scale(1.03);
+      transition:0.4s;
+    }
+
+    .nav-blur{
+      backdrop-filter:blur(14px);
+      background:rgba(2,6,23,0.7);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="fixed w-full z-50 nav-blur border-b border-slate-800">
+
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+      <h1 class="text-2xl font-bold gradient-text">
+        Nagaraju Kurra
+      </h1>
+
+      <ul class="hidden md:flex gap-8 text-sm text-gray-300">
+
+        <li>
+          <a href="#about" class="hover:text-cyan-400 duration-300">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a href="#skills" class="hover:text-cyan-400 duration-300">
+            Skills
+          </a>
+        </li>
+
+        <li>
+          <a href="#projects" class="hover:text-cyan-400 duration-300">
+            Projects
+          </a>
+        </li>
+
+        <li>
+          <a href="#education" class="hover:text-cyan-400 duration-300">
+            Education
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact" class="hover:text-cyan-400 duration-300">
+            Contact
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="min-h-screen hero-bg flex items-center pt-28">
+
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT -->
+
+      <div>
+
+        <p class="text-cyan-400 mb-4 text-lg">
+          Welcome To My Portfolio
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+
+          Hi, I'm
+          <span class="gradient-text">
+            Nagaraju Kurra
+          </span>
+
+        </h1>
+
+        <h2 class="text-2xl md:text-3xl text-gray-300 mb-6">
+
+          Aspiring Software Developer |
+          AI Enthusiast |
+          Web Developer
+
+        </h2>
+
+        <p class="text-gray-400 leading-8 text-lg mb-8 max-w-xl">
+
+          Passionate Electronics & Communication Engineering graduate
+          skilled in Java, Web Development, IoT, and Machine Learning concepts.
+          I enjoy building innovative software solutions and continuously
+          learning modern technologies.
+
+        </p>
+
+        <div class="flex flex-wrap gap-5">
+
+          <!-- RESUME BUTTON -->
+
+          <a href="./Final_Updated_Resume(4).pdf"
+             download
+             class="px-8 py-4 rounded-2xl bg-cyan-500 hover:bg-cyan-600 duration-300 font-semibold glow">
+
+             Download Resume
+
+          </a>
+
+          <!-- GITHUB -->
+
+          <a href="https://github.com/nagarajukurra02-dotcom"
+            target="_blank"
+            class="px-8 py-4 rounded-2xl border border-cyan-400 hover:bg-cyan-500 duration-300">
+
+            GitHub
+
+          </a>
+
+          <!-- LINKEDIN -->
+
+          <a href="https://www.linkedin.com/feed/"
+            target="_blank"
+            class="px-8 py-4 rounded-2xl border border-purple-400 hover:bg-purple-500 duration-300">
+
+            LinkedIn
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+
+      <div class="flex justify-center">
+
+        <div class="relative">
+
+          <div class="absolute inset-0 bg-cyan-500 blur-[100px] opacity-20 rounded-full"></div>
+
+          <img src="Screenshot 2026-05-14 144809.png"
+            alt="Nagaraju Kurra"
+            class="relative w-[420px] rounded-[40px] border border-slate-700 shadow-2xl glow profile-image"
+          />
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="py-28">
+
+    <div class="max-w-6xl mx-auto px-6">
+
+      <h2 class="text-5xl font-bold mb-16 text-center gradient-text">
+        About Me
+      </h2>
+
+      <div class="glass rounded-[30px] p-10 md:p-16">
+
+        <p class="text-gray-300 text-lg leading-10 text-center">
+
+          I am an aspiring Software Developer passionate about
+          building scalable and impactful applications.
+          My interests include Web Development, IoT Systems,
+          Artificial Intelligence, and modern software technologies.
+
+          I enjoy solving technical challenges, learning emerging tools,
+          and developing real-world projects that create meaningful impact.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+
+  <section id="skills" class="py-28 bg-slate-950">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+      <h2 class="text-5xl font-bold text-center mb-20 gradient-text">
+        Technical Skills
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="glass skill-card rounded-[30px] p-8">
+
+          <h3 class="text-2xl font-bold text-cyan-400 mb-6">
+            Programming
+          </h3>
+
+          <ul class="space-y-4 text-gray-300">
+
+            <li>Java</li>
+            <li>C</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+
+          </ul>
+
+        </div>
+
+        <div class="glass skill-card rounded-[30px] p-8">
+
+          <h3 class="text-2xl font-bold text-purple-400 mb-6">
+            Tools
+          </h3>
+
+          <ul class="space-y-4 text-gray-300">
+
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>VS Code</li>
+            <li>Arduino IDE</li>
+
+          </ul>
+
+        </div>
+
+        <div class="glass skill-card rounded-[30px] p-8">
+
+          <h3 class="text-2xl font-bold text-pink-400 mb-6">
+            Concepts
+          </h3>
+
+          <ul class="space-y-4 text-gray-300">
+
+            <li>OOPs</li>
+            <li>IoT Fundamentals</li>
+            <li>Machine Learning Basics</li>
+
+          </ul>
+
+        </div>
+
+        <div class="glass skill-card rounded-[30px] p-8">
+
+          <h3 class="text-2xl font-bold text-yellow-400 mb-6">
+            Soft Skills
+          </h3>
+
+          <ul class="space-y-4 text-gray-300">
+
+            <li>Problem Solving</li>
+            <li>Communication</li>
+            <li>Team Collaboration</li>
+            <li>Time Management</li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- PROJECTS -->
+
+<section id="projects" class="py-28">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-5xl font-bold text-center mb-20 gradient-text">
+      Projects
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- PROJECT 1 -->
+
+      <div class="glass project-card rounded-[30px] p-10">
+
+        <h3 class="text-3xl font-bold text-cyan-400 mb-6">
+          Shop Easy Ecommerce Website
+        </h3>
+
+        <p class="text-gray-300 leading-8 mb-6">
+
+          Developed a responsive ecommerce website with product listings,
+          shopping cart functionality, and modern UI design using
+          HTML, CSS, JavaScript, React.js, and backend technologies.
+
+        </p>
+
+        <ul class="space-y-3 text-gray-400">
+
+          <li>• Product Listing & Categories</li>
+          <li>• Shopping Cart System</li>
+          <li>• Responsive UI Design</li>
+          <li>• User Friendly Interface</li>
+
+        </ul>
+
+      </div>
+
+      <!-- PROJECT 2 -->
+
+      <div class="glass project-card rounded-[30px] p-10">
+
+        <h3 class="text-3xl font-bold text-purple-400 mb-6">
+          Smart Village Helper
+        </h3>
+
+        <p class="text-gray-300 leading-8 mb-6">
+
+          Developed a smart village assistance platform that helps users
+          access government schemes, village services, emergency contacts,
+          and important public information easily.
+
+        </p>
+
+        <ul class="space-y-3 text-gray-400">
+
+          <li>• Government Schemes Information</li>
+          <li>• Public Service Assistance</li>
+          <li>• User Friendly Dashboard</li>
+          <li>• Smart Village Management</li>
+
+        </ul>
+
+      </div>
+
+      <!-- PROJECT 3 -->
+
+      <div class="glass project-card rounded-[30px] p-10">
+
+        <h3 class="text-3xl font-bold text-pink-400 mb-6">
+          Portfolio Website
+        </h3>
+
+        <p class="text-gray-300 leading-8 mb-6">
+
+          Designed and developed a modern personal portfolio website
+          with responsive layouts, smooth animations, and professional UI design.
+
+        </p>
+
+        <ul class="space-y-3 text-gray-400">
+
+          <li>• Responsive Web Design</li>
+          <li>• Modern UI/UX</li>
+          <li>• Smooth Navigation</li>
+          <li>• Resume Download Feature</li>
+
+        </ul>
+
+      </div>
+
+      <!-- PROJECT 4 -->
+
+      <div class="glass project-card rounded-[30px] p-10">
+
+        <h3 class="text-3xl font-bold text-yellow-400 mb-6">
+          Restaurant Website
+        </h3>
+
+        <p class="text-gray-300 leading-8 mb-6">
+
+          Built a restaurant website with menu display, food categories,
+          online ordering interface, and attractive responsive layouts.
+
+        </p>
+
+        <ul class="space-y-3 text-gray-400">
+
+          <li>• Food Menu Display</li>
+          <li>• Responsive Design</li>
+          <li>• Online Ordering UI</li>
+          <li>• Interactive User Experience</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="border-t border-slate-800 py-8 text-center text-gray-500">
+
+  <p class="text-lg">
+    Designed & Developed by
+    <span class="text-cyan-400 font-semibold">
+      Nagaraju Kurra
+    </span>
+  </p>
+
+  <p class="mt-2">
+    © 2026 Nagaraju Kurra. All Rights Reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>   
